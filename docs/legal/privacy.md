@@ -55,7 +55,7 @@ Per creare un account Neko devi avere almeno **14 anni** (età del consenso digi
 
 ## 7. Sicurezza
 
-Connessioni sempre cifrate (TLS), accesso ai dati del cloud limitato a ogni singolo utente (Row Level Security), verifica in due passaggi facoltativa, nessuna chiave segreta nell'app. Dettagli tecnici: [docs/security.md](../security.md).
+Connessioni sempre cifrate (TLS), accesso ai dati del cloud limitato a ogni singolo utente (Row Level Security), verifica in due passaggi facoltativa, nessuna chiave segreta nell'app.
 
 ## 8. Modifiche
 
