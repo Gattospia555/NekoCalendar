@@ -1,0 +1,46 @@
+name: Segnala un problema
+description: Qualcosa in NekoCalendar non funziona come dovrebbe
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Grazie per la segnalazione! Prima di scrivere, guarda se qualcuno ha già segnalato lo stesso problema nell'elenco delle segnalazioni.
+        Non inserire dati personali, email o eventi del tuo calendario: questa pagina è pubblica.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Dove succede
+      options:
+        - Calendario (finestra principale)
+        - Widget sul desktop
+        - Promemoria e notifiche
+        - Account Neko e sincronizzazione
+        - Installazione e aggiornamenti
+        - Altro
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Cosa è successo
+      description: Descrivi il problema con parole semplici. Se puoi, trascina qui uno screenshot o un breve video.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Come farlo succedere di nuovo
+      placeholder: "1. Apri…\n2. Premi…\n3. Vedi…"
+  - type: textarea
+    id: expected
+    attributes:
+      label: Cosa ti aspettavi
+  - type: input
+    id: version
+    attributes:
+      label: Versione di NekoCalendar e di Windows
+      description: La versione di NekoCalendar è in Impostazioni → Aggiornamenti.
+      placeholder: "1.0.1 su Windows 11"
+    validations:
+      required: true

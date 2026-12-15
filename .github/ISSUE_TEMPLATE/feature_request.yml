@@ -1,0 +1,20 @@
+name: Proponi un'idea
+description: Una funzione nuova o un miglioramento per NekoCalendar
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ogni idea è benvenuta! Se qualcuno l'ha già proposta, aggiungi un 👍 alla sua segnalazione invece di aprirne una nuova.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Cosa vorresti fare
+      description: Racconta cosa ti serve o cosa ti dà fastidio oggi.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Come te lo immagini
+      description: Va bene anche un disegno o uno screenshot di un'altra app.
